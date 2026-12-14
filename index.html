@@ -4,9 +4,44 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<title>Grot Bot</title>
-<meta http-equiv="refresh" content="0; url=https://grot-signal-desk-mio.kh-ng-gian-l-2274.chatgpt.site/">
-<style>body{margin:0;min-height:100svh;display:grid;place-items:center;background:#11141a;color:#f1f2f6;font:1rem/1.6 system-ui,sans-serif}main{max-width:30rem;padding:2rem}h1{font-size:2rem}a{color:#bcbdff}</style>
+<meta name="theme-color" content="#111820">
+<title>Grot Bot · 找帖子、寫觀點</title>
+<style>
+:root{color-scheme:dark;font:100%/1.6 system-ui,sans-serif;color:#eff6f7;background:#111820}
+*{box-sizing:border-box}
+body{margin:0}main{width:min(100% - 2rem,34rem);margin:clamp(1.5rem,7vh,5rem) auto}
+header{font-weight:750;letter-spacing:.03em;color:#9de1db;margin-bottom:1.5rem}
+h1{font-size:clamp(1.7rem,6vw,2.25rem);line-height:1.25;margin:.3rem 0 .6rem}
+h2{font-size:1.15rem;margin:0}p{color:#b8c7cd;margin:.45rem 0 1.1rem}
+section{background:#19242c;border:1px solid #374650;border-radius:1rem;padding:clamp(1rem,5vw,1.65rem);margin-bottom:1rem}
+label{display:block;font-weight:650;margin-bottom:.4rem}input,textarea,button,a{font:inherit}
+input,textarea{display:block;width:100%;border:1px solid #66777f;background:#101a21;color:#fff;padding:.7rem;border-radius:.55rem}
+textarea{resize:vertical} input::placeholder,textarea::placeholder{color:#a1b0b8}
+button,.button{display:inline-flex;align-items:center;justify-content:center;min-height:46px;border-radius:.6rem;border:0;padding:.6rem 1rem;font-weight:700;cursor:pointer;text-decoration:none}
+.primary{width:100%;background:#a5ece2;color:#0e292a;margin-top:.85rem}.secondary{color:#c5f5f0;background:#24343e;margin-top:.65rem;width:100%}
+summary,a{color:#b9f1e9}summary{cursor:pointer;font-size:1.1rem;font-weight:700;min-height:44px;align-content:center}
+:focus-visible{outline:3px solid #ffdb89;outline-offset:3px}
+details p{margin:.5rem 0 .8rem}footer{padding:.35rem .15rem}footer a{display:inline-block;padding:.45rem 0}
+</style>
 </head>
-<body><main><h1>Grot Bot</h1><p>正在開啟你的私人討論工作台。</p><a href="https://grot-signal-desk-mio.kh-ng-gian-l-2274.chatgpt.site/">開啟 Grot Bot</a></main></body>
-</html>
+<body><main>
+<header>Grot Bot</header>
+<section aria-labelledby="find"><h1 id="find">今天想聊什麼？</h1>
+<p>按一下就能在 X 看大家正在討論的帖子，也可以先輸入你感興趣的話題。</p>
+<form id="search" action="https://x.com/search" method="get">
+<label for="topic">想看的話題</label><input id="topic" name="q" value="AI" maxlength="200" enterkeyhint="search" required>
+<input type="hidden" name="f" value="live"><button class="primary" type="submit">去 X 看討論</button></form>
+<a class="button secondary" href="https://x.com/search?q=%22%E8%93%9D%E4%BA%92%E5%85%B3%22%20OR%20%22%E8%97%8D%E4%BA%92%E9%97%9C%22&amp;f=live">找藍互關帖</a>
+</section>
+<section><details><summary>我想寫一則貼文</summary>
+<form action="https://x.com/intent/tweet" method="get"><label for="draft">想說的話</label>
+<textarea id="draft" name="text" rows="4" required placeholder="我覺得……"></textarea>
+<p>按下後會帶到 X 草稿框。你可以繼續改，最後在 X 按「發布」。</p>
+<button class="primary" type="submit">帶到 X 草稿框</button></form>
+<a class="button secondary" href="https://grot-signal-desk-mio.kh-ng-gian-l-2274.chatgpt.site/compose">讓 Grot 幫我起草</a>
+</details></section>
+<footer><details><summary>自動掃描與草稿箱</summary>
+<p>這裡會開啟私人工作台，可能需要登入建立站點的 ChatGPT 帳號。自動掃描還需要連接 X。</p>
+<a href="https://grot-signal-desk-mio.kh-ng-gian-l-2274.chatgpt.site/">開啟私人工作台</a>
+</details></footer>
+</main></body></html>
